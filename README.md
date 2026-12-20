@@ -6,13 +6,18 @@ Computer Science student and full-stack developer in Kolkata, focused on buildin
 
 ## Selected projects
 
-- [dev-portfolio](https://github.com/Devcodes06/dev-portfolio) — a Windows 11 desktop recreation built with TypeScript.
-- [Krishi-Drishti Frontend](https://github.com/Devcodes06/Krishi-Drishti-Frontend) — the frontend for Krishi Drishti.
-- [KrishiDrishti Model](https://github.com/Devcodes06/KrishiDrishti_Model) — crop recommendation and yield prediction.
+| [dev-portfolio](https://github.com/Devcodes06/dev-portfolio) | [Krishi-Drishti-Frontend](https://github.com/Devcodes06/Krishi-Drishti-Frontend) | [KrishiDrishti_Model](https://github.com/Devcodes06/KrishiDrishti_Model) |
+| --- | --- | --- |
+| A Windows 11 desktop recreation built with TypeScript. | The frontend for Krishi Drishti. | Crop recommendation and yield prediction. |
 
-## Contributions
+## GitHub at a glance
 
-![GitHub contribution overview](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Devcodes06&theme=github_dark)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=devcodes06&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172993101%3Fu%3Dd8fedd3093d09c7525859270bfe111d8bbd3f7bf%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=devcodes06&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172993101%3Fu%3Dd8fedd3093d09c7525859270bfe111d8bbd3f7bf%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Debargha Chowdhury GitHub proof metrics" />
+</picture>
+</p>
 
 Recent open-source work: [proposed Terraform provider configuration docs clarification](https://github.com/hashicorp/web-unified-docs/pull/4145).
 
