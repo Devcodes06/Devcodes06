@@ -4,6 +4,18 @@
 
 Computer Science student and full-stack developer in Kolkata, focused on building scalable, data-driven systems. Also studying for an AI engineer role.
 
+## Skills
+
+| Area | Technologies & concepts |
+| --- | --- |
+| Languages | JavaScript (ES6+), TypeScript, Python, Java, C |
+| Backend & web | Node.js, Express.js, FastAPI, RESTful API design, MVC, JWT, EJS, Bootstrap 5 |
+| Databases | MongoDB, Mongoose, PostgreSQL, MySQL, database normalization, schema indexing |
+| IoT & hardware | Raspberry Pi, ESP32, ESP8266, Arduino, RS485, multi-sensor integration, edge-to-cloud pipelines |
+| AI & ML | scikit-learn (Random Forest classification and regression), generative AI API integration, data preprocessing |
+| Testing & tools | Mocha, Chai, Sinon, Supertest, Postman, Docker, Git, GitHub Actions, Linux CLI |
+| Computer science | OOP, DBMS, computer networks, operating systems, data structures, SDLC |
+
 ## Selected projects
 
 | [dev-portfolio](https://github.com/Devcodes06/dev-portfolio) | [Krishi-Drishti-Frontend](https://github.com/Devcodes06/Krishi-Drishti-Frontend) | [KrishiDrishti_Model](https://github.com/Devcodes06/KrishiDrishti_Model) |
