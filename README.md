@@ -21,6 +21,7 @@ Computer Science student and full-stack developer in Kolkata, focused on buildin
 
 ## GitHub at a glance
 
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=devcodes06&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172993101%3Fu%3Dd8fedd3093d09c7525859270bfe111d8bbd3f7bf%26v%3D4&v=recruiter-stats-1&mode=light" />
@@ -31,3 +32,5 @@ Computer Science student and full-stack developer in Kolkata, focused on buildin
 Recent open-source work: [proposed Terraform provider configuration docs clarification](https://github.com/hashicorp/web-unified-docs/pull/4145).
 
 [Explore my repositories](https://github.com/Devcodes06?tab=repositories) · [View my pull requests](https://github.com/search?q=author%3ADevcodes06+is%3Apr&type=pullrequests)
+
+<p align="center"><img alt="GitHub profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Devcodes06&theme=github_dark" /></p>
