@@ -10,9 +10,14 @@ Computer Science student and full-stack developer in Kolkata, focused on buildin
 
 ## Selected projects
 
-| [dev-portfolio](https://github.com/Devcodes06/dev-portfolio) | [Krishi-Drishti-Frontend](https://github.com/Devcodes06/Krishi-Drishti-Frontend) | [KrishiDrishti_Model](https://github.com/Devcodes06/KrishiDrishti_Model) |
-| --- | --- | --- |
-| A Windows 11 desktop recreation built with TypeScript. | The frontend for Krishi Drishti. | Crop recommendation and yield prediction. |
+[![Dev Portfolio](https://img.shields.io/badge/01-DEV%20PORTFOLIO-1f6feb?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Devcodes06/dev-portfolio)
+<br>A Windows 11 desktop recreation built with TypeScript.
+
+[![Krishi Drishti Frontend](https://img.shields.io/badge/02-KRISHI%20DRISHTI-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devcodes06/Krishi-Drishti-Frontend)
+<br>The frontend for Krishi Drishti.
+
+![Draft XI](https://img.shields.io/badge/03-DRAFT%20XI-238636?style=for-the-badge&logo=github&logoColor=white)
+<br>A mobile-first multiplayer football game · Private repository
 
 ## GitHub at a glance
 
