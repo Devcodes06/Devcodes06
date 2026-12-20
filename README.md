@@ -22,12 +22,6 @@ Computer Science student and full-stack developer in Kolkata, focused on buildin
 ## GitHub at a glance
 
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=devcodes06&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172993101%3Fu%3Dd8fedd3093d09c7525859270bfe111d8bbd3f7bf%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=devcodes06&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172993101%3Fu%3Dd8fedd3093d09c7525859270bfe111d8bbd3f7bf%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Debargha Chowdhury GitHub proof metrics" />
-</picture>
-</p>
 
 Recent open-source work: [proposed Terraform provider configuration docs clarification](https://github.com/hashicorp/web-unified-docs/pull/4145).
 
