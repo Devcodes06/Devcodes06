@@ -6,15 +6,7 @@ Computer Science student and full-stack developer in Kolkata, focused on buildin
 
 ## Skills
 
-| Area | Technologies & concepts |
-| --- | --- |
-| Languages | JavaScript (ES6+), TypeScript, Python, Java, C |
-| Backend & web | Node.js, Express.js, FastAPI, RESTful API design, MVC, JWT, EJS, Bootstrap 5 |
-| Databases | MongoDB, Mongoose, PostgreSQL, MySQL, database normalization, schema indexing |
-| IoT & hardware | Raspberry Pi, ESP32, ESP8266, Arduino, RS485, multi-sensor integration, edge-to-cloud pipelines |
-| AI & ML | scikit-learn (Random Forest classification and regression), generative AI API integration, data preprocessing |
-| Testing & tools | Mocha, Chai, Sinon, Supertest, Postman, Docker, Git, GitHub Actions, Linux CLI |
-| Computer science | OOP, DBMS, computer networks, operating systems, data structures, SDLC |
+![JavaScript, TypeScript, Python, Java, C, Node.js, Express, FastAPI, Bootstrap, MongoDB, PostgreSQL, MySQL and scikit-learn](https://skillicons.dev/icons?i=js,ts,python,java,c,nodejs,express,fastapi,bootstrap,mongodb,postgres,mysql,sklearn&perline=7)
 
 ## Selected projects
 
