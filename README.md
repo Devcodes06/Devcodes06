@@ -2,7 +2,7 @@
 
 ![Full-stack developer building scalable systems](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=58A6FF&width=650&lines=Full-stack+developer;Building+scalable%2C+data-driven+systems;Computer+Science+student)
 
-Computer Science student and full-stack developer in Kolkata, focused on building scalable, data-driven systems.
+Computer Science student and full-stack developer in Kolkata, focused on building scalable, data-driven systems. Also studying for an AI engineer role.
 
 ## Selected projects
 
